@@ -1,0 +1,13 @@
+{
+    "questions":{
+        "beef": "beefConsumption"
+        ,"pork": "porkConsumption" 
+        ,"fish": "fishConsumption"
+        ,"chicken": "chickenConsumption"
+        ,"vegetarian": "vegetarianConsumption"
+        ,"plastic": "plasticConsumption"
+        ,"palmOil": "palmOilConsumption"
+    }
+    ,"total": "totalConsumption"
+}
+

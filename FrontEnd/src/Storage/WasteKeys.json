@@ -1,0 +1,17 @@
+{
+    "questions": {
+        "wasteTypes": "wasteTypes",
+        "separation": "wasteSeparation",
+        "foodWaste": "foodWaste",
+        "composting": "compostingWaste"
+    },
+    "co2Emissions": {
+        "plastic": 3.5,
+        "organic": 4.2,
+        "cardboard": 1.474,
+        "paper": 3.3,
+        "glass": 0.6,
+        "electronics": 1840
+    },
+    "total": "totalWasteGenerated"
+}

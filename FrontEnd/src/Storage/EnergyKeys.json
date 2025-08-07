@@ -1,0 +1,16 @@
+{
+    "questions":{
+        "electricity": "electricityConsumption",
+        "useKitchenElectricity": "useKitchenElecityConsumption",
+        "electricShower": "respElectricShower",
+        "minuElectricShower": "respMinuElectricShower",
+        "useClothesDryer": "RespUseClothesDryer",
+        "useWeek": "RespUseWeek",
+        "energySavingPractices": "RespEnergySavingPractices",
+        "wood": "woodConsumption"
+        ,"gas": "gasConsumption"
+        ,"opcions": "selectedOptions"
+        ,"opcionsPrevious": "selectedOptionsPrevious"
+    }
+    ,"total": "totalConsumptionEnergy"
+}
