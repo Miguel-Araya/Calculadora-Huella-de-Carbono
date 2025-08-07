@@ -1,5 +1,5 @@
 const baseURL:string = import.meta.env.VITE_BASE_URL;
-const apiKey1: string = import.meta.env.VITE_API_KEY1;
+const apiKey1: string = import.meta.env.VITE_API_KEY_GEMINI;
 
 const AppSettings = Object.freeze({
     login: `${baseURL}/Persona/IniciarSesion`
